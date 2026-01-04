@@ -1,0 +1,7 @@
+{
+  "name": "MindSense Ethical IoT",
+  "description": "A privacy-preserving IoT-based mental health early warning system for students, integrating physiological and behavioral data through ethical AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
